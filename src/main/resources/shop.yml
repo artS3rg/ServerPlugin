@@ -1,0 +1,68 @@
+# Магазин: продаваемые ресурсы и цены за 1 единицу
+# Формат: МАТЕРИАЛ: цена (число)
+# Список материалов: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+
+sellable_resources:
+  DIAMOND: 10
+  DIAMOND_BLOCK: 90
+  EMERALD: 8
+  EMERALD_BLOCK: 72
+  GOLD_INGOT: 2
+  GOLD_BLOCK: 18
+  IRON_INGOT: 2
+  IRON_BLOCK: 18
+  COAL: 1
+  COAL_BLOCK: 9
+  LAPIS_LAZULI: 1
+  LAPIS_BLOCK: 9
+  REDSTONE: 1
+  REDSTONE_BLOCK: 9
+  QUARTZ: 1
+  QUARTZ_BLOCK: 4
+  GLOWSTONE_DUST: 2
+  GLOWSTONE: 8
+  BLAZE_ROD: 2
+  ENDER_PEARL: 4
+  GHAST_TEAR: 6
+  MAGMA_CREAM: 3
+  PHANTOM_MEMBRANE: 2
+  LEATHER: 1
+  BONE: 1
+  BONE_BLOCK: 9
+  SLIME_BALL: 2
+  HONEYCOMB: 3
+  PRISMARINE_SHARD: 2
+  PRISMARINE_CRYSTALS: 2
+  NAUTILUS_SHELL: 7
+  SCUTE: 5
+  RABBIT_FOOT: 4
+  SPIDER_EYE: 2
+  FERMENTED_SPIDER_EYE: 4
+  GUNPOWDER: 2
+  STRING: 1
+  FEATHER: 1
+  FLINT: 1
+  CLAY_BALL: 1
+  INK_SAC: 1
+  GLOW_INK_SAC: 3
+
+# Зачарованные книги (магазин «Книги»). enchantment — имя из org.bukkit.enchantments.Enchantment
+# level может быть выше ванильного максимума (ignoreRestrictions).
+# Все записи в enchanted_books подхватываются автоматически; в меню до 21 книги, порядок как в файле (с первого слота).
+enchanted_books:
+  unbreaking5:
+    enchantment: UNBREAKING
+    level: 5
+    price: 10000
+  protection5:
+    enchantment: PROTECTION
+    level: 5
+    price: 10000
+  efficiency7:
+    enchantment: EFFICIENCY
+    level: 7
+    price: 10000
+  sharpness7:
+    enchantment: SHARPNESS
+    level: 7
+    price: 10000

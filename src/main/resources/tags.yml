@@ -1,0 +1,78 @@
+# Префиксы (выдаются админом через /setprefix). id — уникальный ключ.
+# tag — цветной текст перед ником (можно использовать § и коды цветов).
+prefixes:
+  admin:
+    tag: "§c[ADMIN] "
+  player:
+    tag: "§b[Игрок] "
+  yt:
+    tag: "§c[You§fTube] "
+  twitch:
+    tag: "§5[Twitch] "
+
+# Суффиксы/теги (покупаются в магазине за монеты). id, цветной тег и цена.
+# Можно указать зависимость: requires: <id> или requires: [id1, id2]
+# Анимация (опционально):
+#   frames: [" §aКадр1", " §bКадр2", " §cКадр3"]
+#   frame_interval_seconds: 1
+suffixes:
+  heart:
+    tag: " §d♥"
+    price: 1000
+  bear:
+    tag: " §6ʕ•ᴥ•ʔ"
+    price: 1000
+  penis:
+    tag: " §eB===D"
+    price: 1000
+  cat:
+    tag: " §x§f§f§d§e§a§d=^･ｪ･^="
+    price: 1000
+  kitten:
+    tag: " §x§8§0§8§0§8§0₍^. .^₎Ⳋ"
+    price: 1000
+  lamb:
+    tag: " §x§8§7§c§e§f§a૮꒰ ˶• ༝ •˶꒱ა"
+    price: 1000
+  major:
+    tag: " §x§f§f§d§7§0§0§lМажор"
+    price: 5000
+  rainbow:
+    tag: " §fRainbow"
+    price: 5000
+    frames:
+      - " §cR"
+      - " §6A"
+      - " §eI"
+      - " §aN"
+      - " §bB"
+      - " §dO"
+      - " §fW"
+  loading:
+    tag: " §7Loading..."
+    price: 5000
+    frames:
+      - " §0▒▒▒▒▒▒▒▒▒▒ 0%"
+      - " §4██▒▒▒▒▒▒▒▒ 20%"
+      - " §c████▒▒▒▒▒▒ 40%"
+      - " §6██████▒▒▒▒ 60%"
+      - " §e████████▒▒ 80%"
+      - " §a██████████ 100%"
+  random:
+    tag: " §x§f§f§f§a§c§dRandom"
+    price: 5000
+    frames:
+      - " §x§f§f§f§a§c§d⚀"
+      - " §x§f§f§f§a§c§d⚁"
+      - " §x§f§f§f§a§c§d⚂"
+      - " §x§f§f§f§a§c§d⚃"
+      - " §x§f§f§f§a§c§d⚄"
+      - " §x§f§f§f§a§c§d⚅"
+    frame_interval_seconds: 6
+  cookie:
+    tag: " §x§f§f§a§5§0§0Печенько"
+    price: 25000
+  coffee:
+    tag: " §x§8§b§4§5§1§3С кофу"
+    price: 25000
+    requires: [cookie]

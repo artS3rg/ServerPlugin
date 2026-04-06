@@ -1,0 +1,50 @@
+name: AchievementStatistics
+version: 1.0.0
+main: org.artinc.AchievementStatisticsPlugin
+api-version: '1.21'
+author: ArtInc
+description: Плагин для отображения статистики достижений на scoreboard
+
+commands:
+  as:
+    description: Включить/выключить отображение статистики достижений
+    usage: /<command> [on|off]
+    permission: achievementstatistics.use
+    permission-message: У вас нет прав для использования этой команды
+  life:
+    description: Восстановить жизни после смерти
+    usage: /<command>
+    permission: achievementstatistics.life
+    permission-message: У вас нет прав для использования этой команды
+  shop:
+    description: Открыть магазин
+    usage: /<command>
+    permission: achievementstatistics.shop
+    permission-message: У вас нет прав для использования этой команды
+  setprefix:
+    description: Выдать префикс игроку (только для админов)
+    usage: /<command> <ник> <id префикса>
+    permission: achievementstatistics.setprefix
+    permission-message: У вас нет прав для использования этой команды
+  pay:
+    description: Перевести монеты другому игроку
+    usage: /<command> <ник> <сумма>
+    permission: achievementstatistics.pay
+    permission-message: У вас нет прав для использования этой команды
+
+permissions:
+  achievementstatistics.use:
+    description: Разрешение на использование команды /as
+    default: true
+  achievementstatistics.life:
+    description: Разрешение на использование команды /life
+    default: true
+  achievementstatistics.shop:
+    description: Разрешение на использование команды /shop
+    default: true
+  achievementstatistics.setprefix:
+    description: Выдать префикс игроку
+    default: op
+  achievementstatistics.pay:
+    description: Перевод монет игрокам
+    default: true
